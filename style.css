@@ -153,7 +153,7 @@ p {
 /* ============================================
    PROMO / ONGOING EVENT BANNER
    Reusable banner that can be updated to show any upcoming program or event.
-   Image: assets/banner/future-skills-banner.jpg (create this file to replace placeholder)
+   Image: assets/banner/tech-launchpad-christmas-2026.jpg (create this file to replace placeholder)
    ============================================ */
 .promo-banner {
   width: 100%;
@@ -182,7 +182,7 @@ p {
   overflow: hidden;
   border-radius: 12px;
   flex-shrink: 0;
-  background: url('assets/banner/future-skills-banner.jpg') center/cover no-repeat;
+  background: url('assets/banner/tech-launchpad-christmas-2026.jpg') center/cover no-repeat;
   background-color: rgba(0,0,0,0.08);
 }
 .promo-image-link img.promo-image {
@@ -200,6 +200,17 @@ p {
 .promo-banner .promo-title {
   font-weight: 700;
   font-size: 1.05rem;
+}
+.promo-banner .promo-message {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-top: 0.15rem;
+}
+.promo-banner .promo-meta {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  opacity: 0.94;
+  margin-top: 0.2rem;
 }
 .promo-banner .promo-cta {
   display: flex;
@@ -280,6 +291,9 @@ p {
   }
   .promo-banner .promo-title {
     font-size: 1rem;
+  }
+  .promo-banner .promo-meta {
+    font-size: 0.8rem;
   }
   .promo-banner .promo-cta {
     flex-wrap: wrap;
